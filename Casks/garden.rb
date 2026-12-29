@@ -1,6 +1,6 @@
 cask "garden" do
-  version "0.1.0"
-  sha256 "30a407bf4d653388e718c353337a879f622701a8e6cdc544f201a6eb2ea45a84"
+  version "0.1.1"
+  sha256 "708531c9702479604158e916d61af42e31883494620de1b87f9b5e260ef143b8"
 
   url "https://github.com/kjendrzyca/garden-releases/releases/download/v#{version}/Garden-#{version}-arm64.dmg"
   name "Garden"
