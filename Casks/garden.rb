@@ -1,10 +1,10 @@
 cask "garden" do
-  version "0.3.0"
-  sha256 "7639c7f9f576f0d027568968b1a7a3fbfc643a14e6548b87adc326c7ac568cae"
+  version "0.4.0"
+  sha256 "63588c8a883c380b706e0447feb56a37c3c28e133045abf873295fd7f44beb9c"
 
   url "https://github.com/kjendrzyca/garden-releases/releases/download/v#{version}/Garden-#{version}-arm64.dmg"
   name "Garden"
-  desc "Read-only outliner for plain Markdown files"
+  desc "Outliner for plain Markdown files"
   homepage "https://garden.krzysztof.io/"
 
   auto_updates true
